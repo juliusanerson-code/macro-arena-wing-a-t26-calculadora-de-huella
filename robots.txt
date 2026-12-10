@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://macro-arena-wing-a-t26-calculadora-de-huella.pages.dev/sitemap.xml
